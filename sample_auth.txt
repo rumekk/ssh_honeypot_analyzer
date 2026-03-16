@@ -1,0 +1,37 @@
+2026-03-14T00:19:40.698345+00:00 honeypot-srv sshd[1667]: Connection closed by 64.227.155.10 port 53806
+2026-03-14T00:20:34.496447+00:00 honeypot-srv sshd[1671]: Connection closed by authenticating user root 64.227.155.10 port 39344 [preauth]
+2026-03-14T00:21:36.839231+00:00 honeypot-srv sshd[1674]: Connection closed by authenticating user root 64.227.155.10 port 46946 [preauth]
+2026-03-14T00:22:38.662077+00:00 honeypot-srv sshd[1677]: Connection closed by authenticating user root 64.227.155.10 port 39906 [preauth]
+2026-03-14T00:40:16.421862+00:00 honeypot-srv sshd[1703]: Invalid user from 64.62.197.80 port 34835
+2026-03-14T01:01:23.865247+00:00 honeypot-srv sshd[1744]: Connection closed by 167.172.178.241 port 60460
+2026-03-14T01:02:43.529645+00:00 honeypot-srv sshd[1746]: Connection closed by authenticating user root 167.172.178.241 port 52596 [preauth]
+2026-03-14T01:53:52.409323+00:00 honeypot-srv sshd[1831]: Connection closed by authenticating user root 218.23.170.184 port 43520 [preauth]
+2026-03-14T01:53:54.007350+00:00 honeypot-srv sshd[1833]: Connection closed by authenticating user root 218.23.170.184 port 46050 [preauth]
+2026-03-14T01:53:55.587712+00:00 honeypot-srv sshd[1835]: Connection closed by authenticating user root 218.23.170.184 port 47688 [preauth]
+2026-03-14T02:29:33.052462+00:00 honeypot-srv sshd[1996]: Unable to negotiate with 118.193.36.149 port 62330: no matching host key type found. Their offer: ssh-rsa [preauth]
+2026-03-14T03:27:02.165414+00:00 honeypot-srv sshd[2093]: banner exchange: Connection from 3.131.220.121 port 38518: invalid format
+2026-03-14T06:06:10.683443+00:00 honeypot-srv sshd[2615]: error: maximum authentication attempts exceeded for root from 85.225.15.203 port 37512 ssh2 [preauth]
+2026-03-14T06:06:10.686478+00:00 honeypot-srv sshd[2615]: Disconnecting authenticating user root 85.225.15.203 port 37512: Too many authentication failures [preauth]
+2026-03-14T06:06:15.766922+00:00 honeypot-srv sshd[2623]: Invalid user admin from 85.225.15.203 port 38384
+2026-03-14T06:06:15.880751+00:00 honeypot-srv sshd[2623]: Disconnecting invalid user admin 85.225.15.203 port 38384: Too many authentication failures [preauth]
+2026-03-14T06:06:19.582981+00:00 honeypot-srv sshd[2629]: Invalid user oracle from 85.225.15.203 port 39102
+2026-03-14T06:06:22.277409+00:00 honeypot-srv sshd[2635]: Invalid user usuario from 85.225.15.203 port 39596
+2026-03-14T06:06:26.257451+00:00 honeypot-srv sshd[2641]: Invalid user test from 85.225.15.203 port 40156
+2026-03-14T06:06:29.780528+00:00 honeypot-srv sshd[2647]: Invalid user user from 85.225.15.203 port 40890
+2026-03-14T06:06:33.225678+00:00 honeypot-srv sshd[2653]: Invalid user ftpuser from 85.225.15.203 port 41448
+2026-03-14T07:28:20.564712+00:00 honeypot-srv sshd[2913]: Connection closed by 139.59.182.237 port 50924
+2026-03-14T07:29:58.477357+00:00 honeypot-srv sshd[2915]: Invalid user test1 from 139.59.182.237 port 47330
+2026-03-14T07:31:11.931536+00:00 honeypot-srv sshd[2922]: Invalid user test2 from 139.59.182.237 port 59432
+2026-03-14T08:20:38.372158+00:00 honeypot-srv sshd[3024]: error: maximum authentication attempts exceeded for root from 119.192.53.4 port 47078 ssh2 [preauth]
+2026-03-14T08:20:55.441961+00:00 honeypot-srv sshd[3026]: error: maximum authentication attempts exceeded for root from 119.192.53.4 port 47488 ssh2 [preauth]
+2026-03-14T08:40:00.717820+00:00 honeypot-srv sshd[3049]: error: maximum authentication attempts exceeded for root from 109.63.147.75 port 43860 ssh2 [preauth]
+2026-03-14T08:40:18.109940+00:00 honeypot-srv sshd[3061]: Invalid user admin from 109.63.147.75 port 44820
+2026-03-14T08:40:36.790401+00:00 honeypot-srv sshd[3067]: Invalid user oracle from 109.63.147.75 port 45716
+2026-03-14T08:41:39.930702+00:00 honeypot-srv sshd[3093]: Invalid user ftpuser from 109.63.147.75 port 49010
+2026-03-14T08:42:32.363505+00:00 honeypot-srv sshd[3111]: error: maximum authentication attempts exceeded for ubuntu from 109.63.147.75 port 51838 ssh2 [preauth]
+2026-03-14T09:41:38.533479+00:00 honeypot-srv sshd[3200]: Invalid user from 143.198.216.98 port 34570
+2026-03-14T10:23:01.291305+00:00 honeypot-srv sshd[3247]: banner exchange: Connection from 20.84.144.171 port 56128: invalid format
+2026-03-14T10:25:01.315326+00:00 honeypot-srv CRON[3248]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T10:25:01.318271+00:00 honeypot-srv CRON[3248]: pam_unix(cron:session): session closed for user root
+2026-03-14T10:35:01.323254+00:00 honeypot-srv CRON[3257]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-14T10:35:01.326249+00:00 honeypot-srv CRON[3257]: pam_unix(cron:session): session closed for user root
