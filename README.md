@@ -10,7 +10,7 @@ The script processes large log files, identifies IPv4 addresses involved in fail
 * **Regex Parsing:** Utilizes optimized regular expressions to accurately extract IP addresses from unstructured text.
 * **Time-Boxing:** Allows filtering logs by a specific date.
 * **CLI Interface:** Fully controllable via command-line arguments using Python's `argparse`.
-* **Smart CSV Export:** Generates CSV reports for further analysis or visualization.
+* **CSV Export:** Generates CSV reports for further analysis or visualization.
 * **Zero Dependencies:** Built entirely using Python's Standard Library. No external packages are required.
 
 ## Context: AWS Honeypot Deployment

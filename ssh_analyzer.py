@@ -28,24 +28,31 @@ if __name__ == "__main__":
 
     to_display = ip_counter.most_common(args.n)
 
-    if args.date:
-        print(f'Logs from date {args.date}:')
+    if not to_display:
+        if args.date:
+            print("No data for provided date.")
+        else:
+            print("No IP address found in the provided file.")
 
-    for ip, count in to_display:
-        print(f'IP address: {ip}, number of entries {count}.')
-        
-    if args.export:
-        filename = args.export
-        
-        if not filename.endswith('.csv'):
-            filename += ".csv"
+    else:
+        if args.date:
+            print(f'Logs from date {args.date}:')
 
-        with open(filename, mode='w', newline='') as csv_file:
-            writer = csv.writer(csv_file)
+        for ip, count in to_display:
+            print(f'IP address: {ip}, number of entries {count}.')
             
-            writer.writerow(['IP_address', 'Count'])
+        if args.export:
+            filename = args.export
             
-            for ip, count in to_display:
-                writer.writerow([ip, count])
-            
-            print(f'Report saved to file {filename}.')
+            if not filename.endswith('.csv'):
+                filename += ".csv"
+
+            with open(filename, mode='w', newline='') as csv_file:
+                writer = csv.writer(csv_file)
+                
+                writer.writerow(['IP_address', 'Count'])
+                
+                for ip, count in to_display:
+                    writer.writerow([ip, count])
+                
+                print(f'Report saved to file {filename}.')
