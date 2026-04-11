@@ -14,7 +14,11 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     ip_pattern = r"\b(?:[0-9]{1,3}\.){3}[0-9]{1,3}\b"
+    date_pattern = r"^\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2}:\d{2})?"
     ip_counter = Counter()
+    
+    first_date = None
+    last_date = None
 
     with open(args.file) as file:
         for line in file:
@@ -25,6 +29,13 @@ if __name__ == "__main__":
         
             if IPs_found:
                 ip_counter.update(IPs_found)
+                
+                date_match = re.search(date_pattern, line)
+                if date_match:
+                    timestamp = date_match.group(0)
+                    if not first_date:
+                        first_date = timestamp
+                    last_date = timestamp
 
     to_display = ip_counter.most_common(args.n)
 
@@ -35,6 +46,10 @@ if __name__ == "__main__":
             print("No IP address found in the provided file.")
 
     else:
+        if first_date and last_date:
+            print(f'Time range: {first_date} -- {last_date}.')
+            print(f'Unique IPs: {len(ip_counter)}.')
+            
         if args.date:
             print(f'Logs from date {args.date}:')
 
